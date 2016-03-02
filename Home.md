@@ -4,9 +4,15 @@ report-cards is a reporting library (or toolkit, or environment - not sure what 
 
 Sources of data to watch/read for ideas and plans:
 [Bret Victor] (http://worrydream.com/)
+
 [Figwheel Video](https://www.youtube.com/watch?v=j-kj2qwJa_E)
+
 [Devcards Video](https://www.youtube.com/watch?v=G7Z_g2fnEDg)
+
 [excel-templates Video](https://www.youtube.com/watch?v=qnJs79W0BDo)
+
 [chestnut video] (https://www.youtube.com/watch?v=GcdAIVOWBUQ)
+
+[Cursive grammars] (https://www.youtube.com/watch?v=kt4haSH2xcs)
 
 
