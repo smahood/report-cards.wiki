@@ -5,7 +5,7 @@ Notes from video
 - Based on figwheel and gives live reloading beyond figwheel
 - easy to deploy - 2 commands to get to Heroku
 - uberjar support
-- 
+
 
 Notes from starting new project
 - Need to include devcards
