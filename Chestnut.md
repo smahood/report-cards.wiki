@@ -14,4 +14,3 @@ Notes from starting new project
 - Can specify SASS, but want to use Garden
 - Look into yada instead of compojure
 - (browser-repl) doesn't seem to work at all in Cursive REPL
-- 
